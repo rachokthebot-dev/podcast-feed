@@ -9,6 +9,19 @@
     <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Voice comparison: pick the most human</title>
+      <description>A conversation about "Voice comparison: pick the most human" by Open Tabs.
+</description>
+      <itunes:summary>A conversation about "Voice comparison: pick the most human" by Open Tabs.
+</itunes:summary>
+      <enclosure url="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-voice-comparison-1797720197.mp3" length="7274969" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-voice-comparison-1797720197.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 22:43:17 GMT</pubDate>
+      <itunes:duration>454</itunes:duration>
+      <itunes:author>Open Tabs</itunes:author>
+      <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-voice-comparison.png"/>
+    </item>
+    <item>
       <title>From Hierarchy to Intelligence</title>
       <description>A conversation about "From Hierarchy to Intelligence" by Jack Dorsey and Roelof Botha.
 
