@@ -9,6 +9,19 @@
     <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Voice comparison 2: Phonon voices</title>
+      <description>A conversation about "Voice comparison 2: Phonon voices" by Open Tabs.
+</description>
+      <itunes:summary>A conversation about "Voice comparison 2: Phonon voices" by Open Tabs.
+</itunes:summary>
+      <enclosure url="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-phonon-voices-1797722026.mp3" length="4790765" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-phonon-voices-1797722026.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 23:13:46 GMT</pubDate>
+      <itunes:duration>299</itunes:duration>
+      <itunes:author>Open Tabs</itunes:author>
+      <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-phonon-voices.png"/>
+    </item>
+    <item>
       <title>Voice comparison: pick the most human</title>
       <description>A conversation about "Voice comparison: pick the most human" by Open Tabs.
 </description>
