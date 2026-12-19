@@ -8,7 +8,6 @@
     <itunes:author>podcastify</itunes:author>
     <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:block>Yes</itunes:block>
     <item>
       <title>AI 10X acceleration in 2027</title>
       <description>A conversation about "AI 10X acceleration in 2027" by Elad Gil.
