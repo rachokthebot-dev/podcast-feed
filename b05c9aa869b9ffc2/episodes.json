@@ -9,5 +9,16 @@
     "bytes": 14541734,
     "seconds": 1211,
     "date": 1797717703.6797874
+  },
+  {
+    "episode": "2026-12-19-from-hierarchy-to-intelligence",
+    "file": "2026-12-19-from-hierarchy-to-intelligence-1797719073.mp3",
+    "title": "From Hierarchy to Intelligence",
+    "author": "Jack Dorsey and Roelof Botha",
+    "notes": "A conversation about \"From Hierarchy to Intelligence\" by Jack Dorsey and Roelof Botha.\n\n1. Two Thousand Years of Passing Notes: Every organizational structure we use today — span of control, line and staff, the org chart itself — was invented by militaries and railroads to solve one problem: routing information through layers because a single leader can only manage three to eight people.\n2. The Tradeoff Nobody Ever Broke: From McKinsey's matrix to Spotify squads, Zappos' holacracy and Valve's flatness, every attempt to escape hierarchy has run into the same wall: narrowing span of control means adding layers, and more layers mean slower information.\n3. A Company Built as an Intelligence: Block argues that AI can finally do the job hierarchy existed to do — holding a continuously updated world model of the company — and that money is the honest fuel for the customer world model that makes it useful.\n4. The Edge and the Three Roles: If the intelligence lives in the system, people move to the edge where the model meets reality, and the org collapses into individual contributors, DRIs who own cross-cutting problems, and player-coaches — leaving no need for a permanent middle management layer.\n5. Coda: Humans Were Never the Only Option: Companies move fast or slow based on information flow, and for two thousand years layers were the only way to move it — the real question now is whether humans still have to be the thing those layers do.\n\nOriginal: https://block.xyz/inside/from-hierarchy-to-intelligence",
+    "image": "2026-12-19-from-hierarchy-to-intelligence.png",
+    "bytes": 14474096,
+    "seconds": 1206,
+    "date": 1797719073.8869536
   }
 ]
