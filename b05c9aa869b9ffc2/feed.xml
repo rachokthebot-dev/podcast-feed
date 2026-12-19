@@ -8,30 +8,31 @@
     <itunes:author>podcastify</itunes:author>
     <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
     <item>
       <title>AI 10X acceleration in 2027</title>
       <description>A conversation about "AI 10X acceleration in 2027" by Elad Gil.
 
-1. Everything Is Moving Faster Than the News: AI capability is compounding exponentially while communication and adoption stay roughly linear, so November 2025's Claude Opus 4.5 moment marked a real inflection that most of the world hasn't caught up to yet.
-2. Pay Exponential Prices, But Only for Exponential Companies: In genuine technology shifts a few companies drive the wave and deserve exponential valuations, while the world splits into the 99% who use AI casually, the 1% who go AI-native and accelerate, and the 0.0001% at frontier labs with early model access.
-3. Rework the Company, Spin Up the Swarm, Brace for Cyber: Just as factories were rebuilt around electric power lines, enterprises must rebuild workflows and orgs around AI as agentic swarms become default teams — and the same LLMs that hand every individual nation-state-grade cyber capability mean 2027 brings more attacks, more defense revenue, and more media hysteria.
-4. Suddenly Everything Works: As stacked S-curves flip fields like math, biology, physics and real-world design almost overnight, weak recursive self-improvement keeps compounding, forcing new agent governance, blurring company categories, and making fast growth (or fast quitting) the startup test.
-5. Bio, Borders, Taste, and Time Zones of the Future: Vertically integrated AI biopharma, consumer biohacking, radical transparency, AI taste, open-weight models and national AI strategy all collide into a world of temporal displacement — where different people live a year, a today, or a future apart — but the author stays optimistic that diseases get cured and 2027 is a big year.
+1. Fast Year, Slow World: AI capability is compounding exponentially while understanding and deployment lag years behind it, so today's tiny revenues look small in 3-5 years and the people who go AI-native will run away from everyone still on the linear path.
+2. Swarms, Spin Doctors, and the Security Bill: Agentic swarms are becoming the default unit of work — forcing companies to redesign teams and orgs around them, pushing the industry to pick friendlier words than "swarm," and handing every individual nation-state-grade cyberattack power that only matching defensive swarms can offset.
+3. The Year Everything Flips: Five years of stacked S-curves mean whole fields — math, biology, physics, materials, robotics and systems-heavy planning — will suddenly flip in 2027 as weak recursive self-improvement compounds, blurring the lines between code, cyber and knowledge work while agent governance becomes its own discipline.
+4. Quit Faster, Build Faster: Speed is the whole strategy: startups that don't hit fast growth should give up and move on, hardware and software collapse into co-design, and AI-built molecules will run in silico through vertically integrated biopharma that regulators slow down — which pushes impatient patients toward personal biohacking.
+5. Different Time Zones, Same Future: Open models, national strategies, AI-driven trading funds and agent-swarm transparency all feed one picture: information becomes ever easier to dig up, and humanity now lives in overlapping eras — the 99% in the recent past, the 1% in today, the 0.0001% in the future — which is a reason for optimism, not fear.
 
 Original: https://x.com/eladgil/status/2133665154470683001</description>
       <itunes:summary>A conversation about "AI 10X acceleration in 2027" by Elad Gil.
 
-1. Everything Is Moving Faster Than the News: AI capability is compounding exponentially while communication and adoption stay roughly linear, so November 2025's Claude Opus 4.5 moment marked a real inflection that most of the world hasn't caught up to yet.
-2. Pay Exponential Prices, But Only for Exponential Companies: In genuine technology shifts a few companies drive the wave and deserve exponential valuations, while the world splits into the 99% who use AI casually, the 1% who go AI-native and accelerate, and the 0.0001% at frontier labs with early model access.
-3. Rework the Company, Spin Up the Swarm, Brace for Cyber: Just as factories were rebuilt around electric power lines, enterprises must rebuild workflows and orgs around AI as agentic swarms become default teams — and the same LLMs that hand every individual nation-state-grade cyber capability mean 2027 brings more attacks, more defense revenue, and more media hysteria.
-4. Suddenly Everything Works: As stacked S-curves flip fields like math, biology, physics and real-world design almost overnight, weak recursive self-improvement keeps compounding, forcing new agent governance, blurring company categories, and making fast growth (or fast quitting) the startup test.
-5. Bio, Borders, Taste, and Time Zones of the Future: Vertically integrated AI biopharma, consumer biohacking, radical transparency, AI taste, open-weight models and national AI strategy all collide into a world of temporal displacement — where different people live a year, a today, or a future apart — but the author stays optimistic that diseases get cured and 2027 is a big year.
+1. Fast Year, Slow World: AI capability is compounding exponentially while understanding and deployment lag years behind it, so today's tiny revenues look small in 3-5 years and the people who go AI-native will run away from everyone still on the linear path.
+2. Swarms, Spin Doctors, and the Security Bill: Agentic swarms are becoming the default unit of work — forcing companies to redesign teams and orgs around them, pushing the industry to pick friendlier words than "swarm," and handing every individual nation-state-grade cyberattack power that only matching defensive swarms can offset.
+3. The Year Everything Flips: Five years of stacked S-curves mean whole fields — math, biology, physics, materials, robotics and systems-heavy planning — will suddenly flip in 2027 as weak recursive self-improvement compounds, blurring the lines between code, cyber and knowledge work while agent governance becomes its own discipline.
+4. Quit Faster, Build Faster: Speed is the whole strategy: startups that don't hit fast growth should give up and move on, hardware and software collapse into co-design, and AI-built molecules will run in silico through vertically integrated biopharma that regulators slow down — which pushes impatient patients toward personal biohacking.
+5. Different Time Zones, Same Future: Open models, national strategies, AI-driven trading funds and agent-swarm transparency all feed one picture: information becomes ever easier to dig up, and humanity now lives in overlapping eras — the 99% in the recent past, the 1% in today, the 0.0001% in the future — which is a reason for optimism, not fear.
 
 Original: https://x.com/eladgil/status/2133665154470683001</itunes:summary>
-      <enclosure url="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-ai-10x-acceleration-in-2027.mp3" length="14371894" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-19-ai-10x-acceleration-in-2027.mp3</guid>
-      <pubDate>Sat, 19 Dec 2026 18:05:29 GMT</pubDate>
-      <itunes:duration>1197</itunes:duration>
+      <enclosure url="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-ai-10x-acceleration-in-2027-1797717703.mp3" length="14541734" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-ai-10x-acceleration-in-2027-1797717703.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 22:01:43 GMT</pubDate>
+      <itunes:duration>1211</itunes:duration>
       <itunes:author>Elad Gil</itunes:author>
       <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-ai-10x-acceleration-in-2027.png"/>
     </item>
