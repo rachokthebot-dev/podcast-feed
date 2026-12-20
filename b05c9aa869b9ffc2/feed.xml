@@ -67,18 +67,5 @@ Original article: https://x.com/eladgil/status/2133665154470683001</itunes:summa
       <itunes:author>Elad Gil</itunes:author>
       <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-ai-10x-acceleration-in-2027.png"/>
     </item>
-    <item>
-      <title>Voice comparison 2: Phonon voices</title>
-      <description>A conversation about "Voice comparison 2: Phonon voices" by Open Tabs.
-</description>
-      <itunes:summary>A conversation about "Voice comparison 2: Phonon voices" by Open Tabs.
-</itunes:summary>
-      <enclosure url="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-phonon-voices-1797722026.mp3" length="4790765" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-19-phonon-voices-1797722026.mp3</guid>
-      <pubDate>Sat, 19 Dec 2026 23:13:46 GMT</pubDate>
-      <itunes:duration>299</itunes:duration>
-      <itunes:author>Open Tabs</itunes:author>
-      <itunes:image href="https://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/2026-12-19-phonon-voices.png"/>
-    </item>
   </channel>
 </rss>
