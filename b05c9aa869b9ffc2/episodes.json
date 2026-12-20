@@ -22,17 +22,5 @@
     "bytes": 13683248,
     "seconds": 1140,
     "date": 1797722754.1858814
-  },
-  {
-    "episode": "2026-12-20-phonon-13m",
-    "file": "2026-12-20-phonon-13m-1797792559.mp3",
-    "title": "Voice test: new Phonon (A/B)",
-    "author": "Open Tabs",
-    "notes": "A conversation about \"Voice test: new Phonon (A/B)\" by Open Tabs.",
-    "notes_html": "<p>Voice test: new Phonon (A/B)</p>",
-    "image": "2026-12-20-phonon-13m.png",
-    "bytes": 2416769,
-    "seconds": 150,
-    "date": 1797792559.1673434
   }
 ]
