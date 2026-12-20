@@ -26,6 +26,12 @@
   details { margin-top:8px; color:#d9dbe6; font-size:15px; }
   summary { cursor:pointer; color:var(--accent); }
   details a { color:#9ec5ff; overflow-wrap:anywhere; }
+  section.about { margin-top:40px; padding-top:26px; border-top:1px solid #ffffff1f; color:#d9dbe6; }
+  section.about h3 { margin:22px 0 8px; font-size:18px; color:var(--text); }
+  section.about ol { padding-left:22px; margin:0; }
+  section.about li { margin-bottom:6px; }
+  section.about a { color:#9ec5ff; }
+  .small { color:var(--muted); font-size:14px; }
   @media (max-width: 560px) { header { flex-direction:column; text-align:center; }
     article { gap:12px; padding:14px; } article > img { width:64px; height:64px; } h2 { font-size:17px; } }
 </style></head>
@@ -35,8 +41,9 @@
   <div>
     <h1>Open Tabs</h1>
     <p>The articles you meant to read, talked through. Friendly conversations that keep the details and make the key ideas stick.</p>
-    <a class="btn" href="podcast://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/feed.xml">Follow in Podcasts</a>
-    <a class="btn ghost" href="feed.xml">RSS feed</a>
+    <a class="btn" href="podcast://rachokthebot-dev.github.io/podcast-feed/b05c9aa869b9ffc2/feed.xml?v=2">Follow in Podcasts</a>
+    <a class="btn ghost" href="feed.xml?v=2">RSS feed</a>
+    <a class="btn ghost" href="https://github.com/rachokthebot-dev/podcastify">GitHub</a>
   </div>
 </header>
 <article>
@@ -57,4 +64,26 @@
     <details><summary>Show notes</summary><p>A conversation about "<a href="https://x.com/eladgil/status/2133665154470683001">AI 10X acceleration in 2027</a>" by Elad Gil.</p><p><b>Chapters</b><br>1. Fast Year, Slow World: AI capability is compounding exponentially while understanding and deployment lag years behind it, so today's tiny revenues look small in 3-5 years and the people who go AI-native will run away from everyone still on the linear path.<br>2. Swarms, Spin Doctors, and the Security Bill: Agentic swarms are becoming the default unit of work — forcing companies to redesign teams and orgs around them, pushing the industry to pick friendlier words than "swarm," and handing every individual nation-state-grade cyberattack power that only matching defensive swarms can offset.<br>3. The Year Everything Flips: Five years of stacked S-curves mean whole fields — math, biology, physics, materials, robotics and systems-heavy planning — will suddenly flip in 2027 as weak recursive self-improvement compounds, blurring the lines between code, cyber and knowledge work while agent governance becomes its own discipline.<br>4. Quit Faster, Build Faster: Speed is the whole strategy: startups that don't hit fast growth should give up and move on, hardware and software collapse into co-design, and AI-built molecules will run in silico through vertically integrated biopharma that regulators slow down — which pushes impatient patients toward personal biohacking.<br>5. Different Time Zones, Same Future: Open models, national strategies, AI-driven trading funds and agent-swarm transparency all feed one picture: information becomes ever easier to dig up, and humanity now lives in overlapping eras — the 99% in the recent past, the 1% in today, the 0.0001% in the future — which is a reason for optimism, not fear.</p><p><b>Links from the article</b><br>• <a href="https://alpo.ge/remark.pdf">own inflection</a><br>• <a href="https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable">money can transform into labor directly</a><br>• <a href="https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf?utm_source=chatgpt.com">Graph from here.</a><br>• <a href="https://openai.com/index/navier-stokes-solution/">10,000 agents working in parallel</a><br>• <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/#:~:text=A%20final%2C%20particularly%20vivid%20finding">OpenAI/Hugging Face incident</a><br>• <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">how the agents coordinated</a><br>• <a href="https://www.youtube.com/watch?v=GzEtpAKYRvE&amp;t=720s">framework for runaway/strong RSI</a><br>• <a href="https://sijbrandij.substack.com/p/im-going-founder-mode-on-my-cancer">fighting his own malignant bone cancer</a></p><p><b>Mentioned in the episode</b><br>• <a href="https://duckduckgo.com/?q=Lady+of+Mazes+%28novel%29">Lady of Mazes (novel)</a> (The post-singularity, overlapping-timeline world the author uses to frame the 99%/1%/0.0001% split.)<br>• <a href="https://duckduckgo.com/?q=Lean+theorem+prover">Lean theorem prover</a> (Cited as the machinery behind AI's math gains, which the author expects to carry into physics.)</p><p><b>Original article</b><br><a href="https://x.com/eladgil/status/2133665154470683001">https://x.com/eladgil/status/2133665154470683001</a></p></details>
   </div>
 </article>
+<section class="about">
+  <h3>Why turn articles into podcasts?</h3>
+  <p>Great long reads pile up as open tabs and never get read. Turning each one into a short conversation moves it
+  to time you already have, like a run, a commute or the dishes. Listening to two people talk it through is also
+  easier to follow and remember than a wall of text: the host asks the questions you'd ask, the guest explains with
+  the author's own details, and each chapter ends with a takeaway that is given a moment to sink in.</p>
+
+  <h3>How each episode is made</h3>
+  <ol>
+    <li><b>Read.</b> The article is fetched and split into sections.</li>
+    <li><b>Plan.</b> A language model groups the sections into chapters, each with one big idea and a memorable image to hang it on.</li>
+    <li><b>Write.</b> The model writes a host/guest conversation for each chapter, with transitions, reactions,
+      some pushback and a takeaway. An automatic check makes sure the article's numbers, names and terms made it into the script.</li>
+    <li><b>Voice.</b> A text-to-speech model reads the two parts, with pauses shaped for reactions, takeaways and chapter breaks.</li>
+    <li><b>Publish.</b> A cover is drawn, show notes list the links and resources worth following up, and the episode is added to this feed.</li>
+  </ol>
+  <p>Everything runs locally on a Mac. The script is written by Qwen4-35B-A3B, the voices are Phonon 13M by Gradium,
+  and the covers are drawn by ERNIE-Image-Turbo. The voices were picked in blind listening tests. About 30 minutes
+  per episode, almost all of it script writing.</p>
+  <p class="small">Code and prompts: <a href="https://github.com/rachokthebot-dev/podcastify">github.com/rachokthebot-dev/podcastify</a>.
+  Articles belong to their authors; episodes are made for personal listening.</p>
+</section>
 </main></body></html>
