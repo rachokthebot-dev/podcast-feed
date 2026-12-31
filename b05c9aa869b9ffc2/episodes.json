@@ -82,17 +82,5 @@
     "bytes": 10354556,
     "seconds": 862,
     "date": 1798588632.3181834
-  },
-  {
-    "episode": "2026-12-31-which-sounds-most-human",
-    "file": "2026-12-31-which-sounds-most-human-1798727570.mp3",
-    "title": "Which sounds most human? (X/Y/Z test)",
-    "author": "Open Tabs",
-    "notes": "A conversation about \"Which sounds most human? (X/Y/Z test)\" by Open Tabs.",
-    "notes_html": "<p>Which sounds most human? (X/Y/Z test)</p>",
-    "image": "2026-12-31-which-sounds-most-human.png",
-    "bytes": 6543789,
-    "seconds": 408,
-    "date": 1798727570.8001447
   }
 ]
